@@ -147,11 +147,11 @@ Project weight splits as follows.
 | Mid-semester exam | Sep 24 |
 | Assignment 2 released | Oct 11 |
 | Assignment 2 due | Oct 24 |
-| Project mid submission due | Oct 26 |
+| Project mid submission due | Nov 2 |
 | Assignment 3 released | Oct 29 |
-| Assignment 3 due | Nov 12 |
-| Final project submission due | Nov 23 |
-| Project demos | Nov 26 |
+| Assignment 3 due | Nov 15 |
+| Final project submission due | TBD |
+| Project demos | TBD |
 | End-semester exam | TBD |
 
 </div>
