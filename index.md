@@ -151,8 +151,8 @@ Project weight splits as follows.
 | Assignment 3 released | Oct 29 |
 | Assignment 3 due | Nov 15 |
 | Final project submission due | TBD |
-| Project demos | TBD |
-| End-semester exam | TBD |
+| End-semester exam | Nov 23 |
+| Project demos | Dec 5 and 6 |
 
 </div>
 
