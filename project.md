@@ -55,7 +55,7 @@ ask some of you to move, so put your preferences wisely in the form.
 | Mentor assignment posted | Sep 14 |
 | Timeline document due | Oct 4 |
 | Mid submission due | Nov 2 |
-| Final submission due | TBD |
+| Final submission due | Dec 4 |
 | Demos | Dec 5 and 6 |
 
 </div>
@@ -93,7 +93,7 @@ Everything goes on Moodle. The project is 30% of the course, split as follows.
 | --- | --- | --- |
 | Timeline document | 5% | Oct 4 |
 | Mid submission | 7% | Nov 2 |
-| Final submission and demo | 18% | TBD, demos Dec 5 and 6 |
+| Final submission and demo | 18% | Dec 4, demos Dec 5 and 6 |
 
 </div>
 
