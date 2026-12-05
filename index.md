@@ -111,7 +111,7 @@ than the slot allows.
 
 <div class="table-wrap" markdown="1">
 
-| Component | Weight (Tentative) |
+| Component | Weight |
 | --- | --- |
 | Assignments | 30% |
 | Mid-semester exam | 20% |
@@ -124,7 +124,7 @@ Project weight splits as follows.
 
 <div class="table-wrap" markdown="1">
 
-| Project component | Weight (Tentative) |
+| Project component | Weight |
 | --- | --- |
 | Timeline document | 5% |
 | Mid submission | 7% |
